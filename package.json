@@ -10,7 +10,7 @@
     "@material-ui/lab": "^4.0.0-alpha.25",
     "bootstrap": "^4.3.1",
     "classnames": "^2.2.6",
-    "firebase-admin": "^8.6.0",
+    "firebase-admin": "^13.6.0",
     "material-design-icons": "^3.0.1",
     "react": "^16.9.0",
     "react-bootstrap": "^1.0.0-beta.11",
@@ -18,7 +18,7 @@
     "react-flexbox-grid": "^2.1.2",
     "react-icons": "^3.7.0",
     "react-router-dom": "^5.0.1",
-    "react-scripts": "3.1.0",
+    "react-scripts": "5.0.1",
     "typeface-roboto": "0.0.75"
   },
   "scripts": {
